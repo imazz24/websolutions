@@ -29,10 +29,11 @@ export const siteConfig = {
   availability: "Available for freelance projects",
 
   socials: {
-    // Update the Instagram + TikTok links whenever you're ready.
     whatsapp: "https://wa.me/96170858510",
-    instagram: "#",
-    tiktok: "#",
+    instagram:
+      "https://www.instagram.com/web_solutionslb?igsh=dXM3NHFrc3h0emF1",
+    tiktok:
+      "https://www.tiktok.com/@web_solutionslb?_r=1&_t=ZS-97glZk4Vilx",
   },
 
   // Headline stats (capability-based, not project counts)
