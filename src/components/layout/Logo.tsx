@@ -21,12 +21,12 @@ export function Logo({
     >
       <span className="relative flex h-9 w-9 items-center justify-center transition-transform duration-300 group-hover:scale-105">
         <Image
-          src="/logo-mark.png"
+          src="/logo.jpeg"
           alt={`${siteConfig.brand} logo`}
           width={36}
           height={36}
           priority
-          className="h-9 w-9 object-contain drop-shadow-[0_2px_10px_rgba(148,163,184,0.35)]"
+          className="h-9 w-9 rounded-md object-contain drop-shadow-[0_2px_10px_rgba(148,163,184,0.35)]"
         />
       </span>
       {showText && <span className="font-display">{siteConfig.brand}</span>}

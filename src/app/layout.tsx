@@ -65,10 +65,6 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true },
   },
-  icons: {
-    icon: [{ url: "/logo.jpeg", type: "image/jpeg" }],
-    apple: [{ url: "/logo.jpeg" }],
-  },
 };
 
 export const viewport: Viewport = {
