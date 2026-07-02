@@ -66,8 +66,8 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true },
   },
   icons: {
-    icon: [{ url: "/logo-mark.png", type: "image/png" }],
-    apple: [{ url: "/logo-mark.png" }],
+    icon: [{ url: "/logo.jpeg", type: "image/jpeg" }],
+    apple: [{ url: "/logo.jpeg" }],
   },
 };
 
