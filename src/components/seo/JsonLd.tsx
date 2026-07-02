@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
  */
 export function JsonLd() {
   // Only include real, non-placeholder social links.
-  const sameAs = Object.values(siteConfig.socials).filter(
+  const sameAs = (Object.values(siteConfig.socials) as string[]).filter(
     (url) => url && url !== "#",
   );
 
