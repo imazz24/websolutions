@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mercer.studio — Premium Developer Portfolio
 
-## Getting Started
+A world-class, agency-grade developer portfolio built to convert visitors into
+clients. Minimal, modern, and premium — inspired by Apple, Stripe, and Vercel.
 
-First, run the development server:
+Built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, and
+**Framer Motion**. Fully static, SEO-optimized, accessible, and fast.
+
+## ✨ Features
+
+- **6 polished pages** — Home, About, Services, Work, Process, Contact
+- **Dark / light mode** with no flash-of-incorrect-theme (FOUC-free)
+- **Rich motion** — scroll reveals, animated counters, 3D-tilt project cards,
+  magnetic buttons, marquees, floating gradient orbs, and smooth page
+  transitions (all respect `prefers-reduced-motion`)
+- **Generated project "screenshots"** — on-brand browser mockups rendered in
+  code, so there are zero external images to slow the site down
+- **Case-study portfolio** with filterable archive, features, tech, metrics,
+  live-demo and source-code links
+- **Fully responsive** from 320px to ultrawide
+- **SEO** — per-page metadata, Open Graph image (generated at build), Twitter
+  cards, JSON-LD structured data, `sitemap.xml`, `robots.txt`
+- **Accessible** — semantic HTML, skip link, focus-visible rings, ARIA labels,
+  keyboard-friendly interactions
+- **Static export** — deploy anywhere (Vercel, Netlify, GitHub Pages, S3)
+
+## 🧱 Tech Stack
+
+| Area       | Choice                      |
+| ---------- | --------------------------- |
+| Framework  | Next.js 16 (App Router)     |
+| Language   | TypeScript                  |
+| Styling    | Tailwind CSS v4             |
+| Animation  | Framer Motion 12            |
+| Fonts      | Inter, Sora, JetBrains Mono |
+| Icons      | Hand-authored inline SVGs   |
+
+## 🚀 Getting Started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Build the static site:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build    # outputs static HTML to ./out
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```
+src/
+├── app/                  # Routes (App Router) + SEO files
+│   ├── layout.tsx        # Root layout, fonts, theme, metadata
+│   ├── template.tsx      # Per-navigation page transition
+│   ├── page.tsx          # Home
+│   ├── about/ services/ portfolio/ process/ contact/
+│   ├── sitemap.ts robots.ts opengraph-image.tsx not-found.tsx
+│   └── globals.css       # Design tokens + base styles
+├── components/
+│   ├── layout/           # Navbar, Footer, ThemeToggle, PageHeader, Logo
+│   ├── ui/               # Reusable primitives (Button, Reveal, Counter, …)
+│   ├── sections/         # Home-page sections (Hero, Services, Process, …)
+│   ├── projects/         # Project cards, showcases, generated mockups
+│   ├── contact/          # Contact form
+│   └── seo/              # JSON-LD
+├── config/site.ts        # ⭐ Single source of truth — edit your details here
+├── data/                 # Projects, services, process, testimonials, stack
+└── lib/                  # utils, motion variants, theme provider
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Making It Yours
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **`src/config/site.ts`** — name, role, brand, URL, email, socials, stats.
+2. **`src/data/projects.ts`** — your case studies (each drives a card + a
+   full case-study layout and a generated mockup visual).
+3. **`src/data/services.ts` / `process.ts` / `testimonials.ts` / `stack.ts`**
+   — your offering, workflow, social proof, and tools.
+4. **Colors** — tweak the accent tokens near the top of `globals.css`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The contact form works without a backend: on submit it opens the visitor's
+email client pre-filled. To wire up a real endpoint, replace `handleSubmit`
+in `src/components/contact/ContactForm.tsx` with a `fetch()` call.
 
-## Deploy on Vercel
+## 📄 License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Personal portfolio template — free to adapt for your own use.
