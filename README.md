@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mercer.studio — Premium Developer Portfolio
 
 A world-class, agency-grade developer portfolio built to convert visitors into
@@ -87,3 +88,6 @@ in `src/components/contact/ContactForm.tsx` with a `fetch()` call.
 ## 📄 License
 
 Personal portfolio template — free to adapt for your own use.
+=======
+# websolutions
+>>>>>>> 4e4c39122cde1799d85cb4e842c05f85259439ae
