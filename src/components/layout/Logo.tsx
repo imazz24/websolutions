@@ -21,7 +21,7 @@ export function Logo({
     >
       <span className="relative flex h-9 w-9 items-center justify-center transition-transform duration-300 group-hover:scale-105">
         <Image
-          src="/logo-mark.png"
+          src="/logo.jpeg"
           alt={`${siteConfig.brand} logo`}
           width={36}
           height={36}
